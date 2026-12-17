@@ -119,6 +119,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Grok Bot / Claude Duet / Dots | [kwant](https://github.com/alexsergivan/kwant) |
 | Browse AI | [Crawlee](https://github.com/apify/crawlee) |
 | Typeform | [Formbricks](https://github.com/formbricks/formbricks) |
+| OpenAI Skydive / desktop computer-use agents | [VegaFlow](https://vegaflow.dev/) |
 
 ## Marketing & SEO
 
