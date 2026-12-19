@@ -72,7 +72,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Microsoft Word | [WordCraft](https://getartcraft.com/apps/wordcraft), [LibreOffice Writer](https://www.libreoffice.org/) |
 | Microsoft Excel | [GridCraft](https://getartcraft.com/apps/gridcraft), [LibreOffice Calc](https://www.libreoffice.org/) |
 | PowerPoint | [DeckCraft](https://getartcraft.com/apps/deckcraft), [LibreOffice Impress](https://www.libreoffice.org/) |
-| Adobe Acrobat | [PdfCraft](https://getartcraft.com/apps/pdfcraft) |
+| Adobe Acrobat | [PdfCraft](https://getartcraft.com/apps/pdfcraft), [PDF Bastion](https://github.com/pdfbastion/pdfbastion) (partial — library and CLI to merge, split, compress, sign, redact and protect PDFs) |
 | Notion | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy), [AFFiNE](https://affine.pro/), [Anytype](https://anytype.io/) |
 | Evernote | [Joplin](https://github.com/laurent22/joplin), [Logseq](https://logseq.com/) |
 | NotebookLM | [Knovum](https://github.com/madebyzan/knovum) |
