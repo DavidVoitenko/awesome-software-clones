@@ -161,7 +161,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 |---|---|
 | Substack / Medium | [Ghost](https://github.com/TryGhost/Ghost) |
 | WordPress / Contentful | [Strapi](https://github.com/strapi/strapi), [Payload](https://payloadcms.com/) |
-| GitBook / ReadMe | [Docusaurus](https://github.com/facebook/docusaurus), [MkDocs](https://www.mkdocs.org/) |
+| GitBook / ReadMe | [Docusaurus](https://github.com/facebook/docusaurus), [MkDocs](https://www.mkdocs.org/), [PzzaDocs](https://github.com/pzzaworks/pzza-docs) |
 | Linktree | [LittleLink](https://github.com/sethcottle/littlelink) |
 
 ## Finance
